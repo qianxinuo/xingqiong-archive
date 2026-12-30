@@ -1,0 +1,27 @@
+# 本地运行时数据与内容素材（不提交）
+app/data/
+screenshots/
+godot/data/
+godot/assets/cg/
+godot/assets/books/
+godot/docs/screenshots/
+
+# 构建产物、安装包与日志
+build/
+installer/build/
+installer/staging/
+dist/
+release/
+*.exe
+*.zip
+*.7z
+*.pck
+*.log
+*.tmp
+
+# 引擎缓存与系统文件
+**/.godot/
+*.import
+*.uid
+.DS_Store
+Thumbs.db
